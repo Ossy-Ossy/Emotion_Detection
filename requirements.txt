@@ -1,0 +1,7 @@
+streamlit
+tensorflow
+torch
+transformers
+numpy
+scikit-learn
+pandas
